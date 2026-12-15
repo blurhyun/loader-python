@@ -1,0 +1,10 @@
+{
+  "username": "inthon",
+  "salt": "74f64c6ba3d864506ab79a15959fde2e",
+  "iterations": 600000,
+  "password_hash": "5421332d3b4185f61970d27421fc2a6469eff2ea9f45bf61e0aa59a1a265d133",
+  "license_key": "1234",
+  "expires": "2027-01-13",
+  "file_id": "",
+  "sha256": "1163885b02fa3abdb021974dbb8d5254a781667222878cfd9ad22632bd3f6b85"
+}
